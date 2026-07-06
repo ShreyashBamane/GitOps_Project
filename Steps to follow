@@ -1,0 +1,16 @@
+GitOps & Argo CD Implementation Summary
+Designed and deployed a GitOps pipeline using Argo CD on AWS EKS, enabling automated Kubernetes application delivery with Git as the single source of truth.
+
+Configured IAM roles, EC2 instances, kubectl, eksctl, and created a fully managed EKS cluster for production-ready deployments.
+
+Installed and managed Argo CD components, configured LoadBalancer services, and secured access via initial admin credentials.
+
+Built and deployed applications directly from GitHub repositories using Argo CD UI, ensuring healthy and synced cluster states.
+
+Implemented auto-sync policies for continuous delivery, reducing manual intervention and enabling seamless rollbacks via Git commits.
+
+Applied best practices: namespace isolation (dev/qa/prod), Docker image versioning, Helm/Kustomize for reusability, RBAC for access control, and GitHub branch protection.
+
+Conducted auditing and logging for compliance and debugging, ensuring production-grade reliability.
+
+Successfully managed full lifecycle: cluster creation, application deployment, monitoring, and cluster teardown with eksctl delete cluster.
